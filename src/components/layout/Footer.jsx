@@ -44,7 +44,7 @@ const Footer = () => {
               {/* Social Link Wrappers */}
               <div className="d-flex gap-2 mt-3 mb-3">
                 <a
-                  href="#"
+                  href="https://www.facebook.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-icon"
@@ -58,7 +58,7 @@ const Footer = () => {
                   />
                 </a>
                 <a
-                  href="#"
+                  href="https://x.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-icon"
@@ -72,7 +72,7 @@ const Footer = () => {
                   />
                 </a>
                 <a
-                  href="#"
+                  href="https://www.instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-icon"
@@ -85,7 +85,7 @@ const Footer = () => {
                     className="img-fluid"
                   />
                 </a>
-                <a href="#" className="social-icon">
+                <a href="https://www.youtube.com" className="social-icon">
                   <Image
                     src={youtube}
                     alt="Youtube"

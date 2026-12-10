@@ -42,7 +42,7 @@ export default function ContactPageComp() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const targetWhatsAppNumber = "911234567890";
+    const targetWhatsAppNumber = "919890005150";
 
     const formattedText =
       `*New Inquiry From Website*%0A%0A` +
@@ -294,7 +294,7 @@ export default function ContactPageComp() {
               <div className="map-main-box shadow-sm h-100 rounded-4 overflow-hidden border bg-white">
                 <iframe
                   title="Prachi Tours & Travels"
-                  src="https://www.google.com/maps?q=Nashik,Maharashtra&output=embed"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3750.3189276459016!2d73.75835807585278!3d19.953085473852056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeb52b5475e69%3A0xe00c35b539260a26!2sPrashant%20Nagar%2C%20Pathardi%20Phata%2C%20Nashik%2C%20Maharashtra%20422010!5e0!3m2!1sen!2sin!4v1796895371075!5m2!1sen!2sin"
                   className="map-embed-frame w-100 h-100 border-0 d-block"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
