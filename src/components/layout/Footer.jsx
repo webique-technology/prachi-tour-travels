@@ -205,22 +205,22 @@ const Footer = () => {
                         className="me-2 mt-1 icon flex-shrink-0"
                       />
                     </div>
-                    <Link
-                      href="https://maps.app.goo.gl/dr8vJdnkumcJhJ5D7"
-                      target="_blank"
+                    <div
+                      // href="/#"
+                      // target="_self"
                       className="footer-link d-block"
                     >
                       <span>{t("footer.address")}</span>
-                    </Link>
+                    </div>
                   </li>
                   <li className="d-flex mb-3">
                     <Phone size={18} className="me-2 mt-1 icon flex-shrink-0" />
                     <div>
                       <a
-                        href="tel:+911234567890"
+                        href="tel:+919890005150"
                         className="footer-link d-block"
                       >
-                        +91 12345 67890
+                        +91 98900 05150
                       </a>
                     </div>
                   </li>
@@ -228,10 +228,10 @@ const Footer = () => {
                     <Mail size={18} className="me-2 mt-1 icon flex-shrink-0" />
                     <div className="d-flex flex-column">
                       <a
-                        href="mailto:contact@prachiTravels.com"
+                        href="mailto:samadhanaghav11@gimail.com"
                         className="footer-link"
                       >
-                        contact@prachiTravels.com
+                        samadhanaghav11@gimail.com
                       </a>
                     </div>
                   </li>

@@ -107,17 +107,17 @@ export default function ContactPageComp() {
                       <h4 className="info-title fw-semibold mb-2">
                         {tr("cards.officeTitle", "Our Office")}
                       </h4>
-                      <Link
-                        href="https://maps.app.goo.gl/dr8vJdnkumcJhJ5D7"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                      <div
+                        // href="https://maps.app.goo.gl/dr8vJdnkumcJhJ5D7"
+                        // target="_blank"
+                        // rel="noopener noreferrer"
                         className="info-anchor-link fw-semibold text-decoration-none"
                       >
                         {tr(
                           "cards.officeAddress",
-                          "Shop No. 7, Nysa Business Centre, Ghadge Nagar, Makhmalabad, Nashik, Maharashtra 422003",
+                          "Flat No. 05, Anandwan Apartment, Prashant Nagar, Pathardi Phata, Nashik, Maharashtra 422010",
                         )}
-                      </Link>
+                      </div>
                     </div>
                   </div>
                 </Col>
@@ -133,10 +133,10 @@ export default function ContactPageComp() {
                         {tr("cards.emailTitle", "Email Us")}
                       </h4>
                       <Link
-                        href="mailto:contact@prachiTravels.com"
+                        href="mailto:samadhanaghav11@gimail.com"
                         className="info-anchor-link fw-semibold text-decoration-none overflow-auto text-break"
                       >
-                        contact@prachiTravels.com
+                        samadhanaghav11@gimail.com
                       </Link>
                     </div>
                   </div>
@@ -153,10 +153,10 @@ export default function ContactPageComp() {
                         {tr("cards.callTitle", "Call Us")}
                       </h4>
                       <Link
-                        href="tel:+911234567890"
+                        href="tel:+919890005150"
                         className="info-anchor-link fw-semibold text-decoration-none"
                       >
-                        +91 12345 67890
+                        +91 98900 05150
                       </Link>
                       <p className="info-description mb-0 text-muted small">
                         {tr(

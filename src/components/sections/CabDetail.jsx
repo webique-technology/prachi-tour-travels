@@ -299,7 +299,7 @@ const CabDetail = ({ cab }) => {
               <Row className="g-3 mt-1">
                 <Col xs={6}>
                   <LinkPillBtn
-                    href={"tel:+911234567890"}
+                    href={"tel:+919890005150"}
                     icon={<PhoneCall size={18} />}
                     btnText={tr("callUsBtn", "Call Us")}
                     varaint="pill-btn accent rounded-2 text-center w-100 d-block py-2"
@@ -307,7 +307,7 @@ const CabDetail = ({ cab }) => {
                 </Col>
                 <Col xs={6}>
                   <LinkPillBtn
-                    href={`https://wa.me/911234567890?text=${encodeURIComponent("Hello! I want to book a Cab request.")}`}
+                    href={`https://wa.me/919890005150?text=${encodeURIComponent("Hello! I want to book a Cab request.")}`}
                     target="_blank"
                     btnText={tr("whatsappBtn", "Chat with Us")}
                     img={"/images/whatsapp.svg"}

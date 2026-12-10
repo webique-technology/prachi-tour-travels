@@ -238,7 +238,7 @@ export const DetailPage1 = ({ dataObject }) => {
               <Row className="g-4 mt-2">
                 <Col>
                   <LinkPillBtn
-                    href={"tel:+911234567890"}
+                    href={"tel:+919890005150"}
                     icon={<PhoneCall size={18} />}
                     btnText={callBtnLabel}
                     varaint="pill-btn accent rounded-2 text-center w-100 d-block"
@@ -246,7 +246,7 @@ export const DetailPage1 = ({ dataObject }) => {
                 </Col>
                 <Col>
                   <LinkPillBtn
-                    href={`https://wa.me/911234567890?text=${encodeURIComponent("Hello! I want to book a Cab request.")}`}
+                    href={`https://wa.me/919890005150?text=${encodeURIComponent("Hello! I want to book a Cab request.")}`}
                     target="_blank"
                     btnText={whatsappBtnLabel}
                     img={"/images/whatsapp.svg"}

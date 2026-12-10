@@ -82,20 +82,20 @@ const NavSidebar = ({ setIsMenuOpen }) => {
                 />
                 <div>
                   <a
-                    href="tel:+911234567890"
+                    href="tel:+919890005150"
                     className="text-decoration-none small-base d-block"
                   >
-                    +91 12345 67890
+                    +91 98900 05150
                   </a>
                 </div>
               </li>
               <li className="d-flex gap-1 poppins">
                 <div>
                   <a
-                    href="mailto:contact@prachiTravels.com"
+                    href="mailto:samadhanaghav11@gimail.com"
                     className="text-decoration-none small-base"
                   >
-                    contact@prachiTravels.com
+                    samadhanaghav11@gimail.com
                   </a>
                 </div>
               </li>

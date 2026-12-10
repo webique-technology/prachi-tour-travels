@@ -121,9 +121,9 @@ export default function Home() {
     titlePrefix: "Ready to Travel?",
     titleHighlight: "for a Safe ",
     titleSuffix: "& On-Time Ride!",
-    iosLink: "tel:+911234567890",
+    iosLink: "tel:+919890005150",
     androidLink:
-      "https://wa.me/911234567890?text=Hello%2C%20I%20would%20like%20to%20book%20a%20cab.%20Please%20provide%20more%20details.",
+      "https://wa.me/919890005150?text=Hello%2C%20I%20would%20like%20to%20book%20a%20cab.%20Please%20provide%20more%20details.",
     mockupImageSrc: "/images/promo-mobiles.png",
     // Can accept imported static object 'dualPhonesMockup' or normal string route paths
   };

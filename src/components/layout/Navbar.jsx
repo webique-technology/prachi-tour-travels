@@ -169,7 +169,7 @@ const Navbar = () => {
 
             <LinkPillBtn
               btnText={t("nav.bookNow")}
-              target={"_blank"}
+              target={"_self"}
               href={"/contact-us"}
             />
           </div>

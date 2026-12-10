@@ -25,7 +25,7 @@ export const TRANSLATIONS = {
       railwayStation: "Railway Station",
       bus: "Bus",
       contactUs: "Contact Us",
-      address: "Coming soon...",
+      address: "Flat No. 05, Anandwan Apartment, Prashant Nagar, Pathardi Phata, Nashik, Maharashtra 422010",
     },
     heroSec: {
       prevSlideAria: "Previous Slide",
@@ -343,7 +343,7 @@ export const TRANSLATIONS = {
       quickLinksTitle: "Quick Links",
       otherServicesTitle: "Other Services",
       contactInfoTitle: "Contact Info",
-      address: "Nashik, Maharashtra",
+      address: "Flat No. 05, Anandwan Apartment, Prashant Nagar, Pathardi Phata, Nashik, Maharashtra 422010",
       links: {
         home: "Home",
         about: "About",
@@ -390,7 +390,7 @@ export const TRANSLATIONS = {
       cards: {
         officeTitle: "Our Office",
         officeAddress:
-          "Nashik, Maharashtra",
+          "Flat No. 05, Anandwan Apartment, Prashant Nagar, Pathardi Phata, Nashik, Maharashtra 422010",
         emailTitle: "Email Us",
         callTitle: "Call Us",
         callNote: "Available 24/7 for support and bookings.",
@@ -430,7 +430,7 @@ export const TRANSLATIONS = {
       railwayStation: "रेलवे स्टेशन",
       bus: "बस",
       contactUs: "संपर्क करें",
-      address: "जल्द आ रहा है...",
+      address: "फ्लैट नंबर 05, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नासिक, महाराष्ट्र 422010",
     },
     heroSec: {
       prevSlideAria: "पिछली स्लाइड",
@@ -744,7 +744,7 @@ export const TRANSLATIONS = {
       quickLinksTitle: "त्वरित लिंक",
       otherServicesTitle: "अन्य सेवाएं",
       contactInfoTitle: "संपर्क जानकारी",
-      address: "नासिक, महाराष्ट्र",
+      address: "फ्लैट नंबर 05, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नासिक, महाराष्ट्र 422010",
       links: {
         home: "होम",
         about: "हमारे बारे में",
@@ -791,7 +791,7 @@ export const TRANSLATIONS = {
       cards: {
         officeTitle: "हमारा कार्यालय",
         officeAddress:
-          "नासिक, महाराष्ट्र",
+          "फ्लैट नंबर 05, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नासिक, महाराष्ट्र 422010",
         emailTitle: "ईमेल करें",
         callTitle: "कॉल करें",
         callNote: "सहायता और बुकिंग के लिए 24/7 उपलब्ध।",
@@ -831,7 +831,7 @@ export const TRANSLATIONS = {
       railwayStation: "रेल्वे स्थानक",
       bus: "बस",
       contactUs: "संपर्क करा",
-      address: "लवकरच येत आहे...",
+      address: "फ्लॅट क्र. ०५, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नाशिक, महाराष्ट्र ४२२०१०",
     },
     heroSec: {
       prevSlideAria: "मागील स्लाइड",
@@ -1145,7 +1145,7 @@ export const TRANSLATIONS = {
       quickLinksTitle: "द्रुत दुवे",
       otherServicesTitle: "इतर सेवा",
       contactInfoTitle: "संपर्क माहिती",
-      address: "नाशिक, महाराष्ट्र",
+      address: "फ्लॅट क्र. ०५, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नाशिक, महाराष्ट्र ४२२०१०",
       links: {
         home: "होम",
         about: "आमच्याबद्दल",
@@ -1192,7 +1192,7 @@ export const TRANSLATIONS = {
       cards: {
         officeTitle: "आमचे कार्यालय",
         officeAddress:
-          "नाशिक, महाराष्ट्र",
+          "फ्लॅट क्र. ०५, आनंदवन अपार्टमेंट, प्रशांत नगर, पाथर्डी फाटा, नाशिक, महाराष्ट्र ४२२०१०",
         emailTitle: "ईमेल करा",
         callTitle: "कॉल करा",
         callNote: "मदत आणि बुकिंगसाठी २४/७ उपलब्ध.",
