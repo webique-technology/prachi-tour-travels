@@ -204,7 +204,7 @@ export default function RootLayout({ children }) {
           <DynamicFooterLinks />
           {/* <IndustryMarquee /> */}
           <Footer />
-          <a
+          <a  
             href="https://wa.me/919890005150?text=Hello%20I%20want%20to%20know%20more"
             target="_blank"
             className="whatsapp-btn"
